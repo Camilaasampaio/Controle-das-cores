@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centraliza verticalmente */
+    min-height: 100vh; /* Garante que o body ocupe 100% da altura da tela */
+    flex-direction: column; /* Coloca os itens (h1, p, button) um abaixo do outro */
+    transition: background-color 0.5s ease; /* Transição suave na cor do body */
+    overflow: hidden;
+}
+
+button{
+    border-radius: 5px;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    background-color: #007bff; /* Exemplo de cor inicial */
+    border: none;
+}
+button:hover{
+    /* Mude a cor quando o mouse passar por cima */
+    background-color: #0056b3; 
+    /* Escale o botão um pouco para dar feedback */
+    transform: scale(1.05);
+}
